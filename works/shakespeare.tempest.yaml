@@ -1,0 +1,82 @@
+work:
+  key: shakespeare.tempest
+  preferred_label: 'The Tempest'
+  alternative_labels:
+    - 'Tmp.'
+  status: draft
+  created: 2027-01-01
+  modified: 2027-01-01
+  creators:
+    - kind: person
+      family: Shakespeare
+      given: William
+
+citation_system: shakespeare-act-scene-line
+
+mappings:
+  - relation: alternateOf
+    conforms_to: 'https://www.wikidata.org/'
+    identifier: 'https://www.wikidata.org/entity/Q86440'
+    source: manual-curation
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+  - relation: isReferencedBy
+    conforms_to: 'https://en.wikipedia.org/'
+    identifier: 'https://en.wikipedia.org/wiki/The_Tempest'
+    source: 'wikidata:Q86440'
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+
+resolvers:
+  - provider: Folger Shakespeare Library
+    edition: 'The Folger Shakespeare, ed. Barbara A. Mowat and Paul Werstine'
+    language: en
+    access: open
+    license: CC-BY-NC-3.0
+    license_url: 'https://www.folger.edu/copyright-policy/'
+    url: 'https://www.folger.edu/explore/shakespeares-works/the-tempest/read/#line-{anchor}'
+    last_checked: '2027-01-01'
+
+# Line counts per scene, read from the line anchors of the page above on
+# 2027-01-01. 2,363 lines.
+references_range:
+  - kind: book_chapter_verse
+    book: '1'
+    counts: [71, 613]
+  - kind: book_chapter_verse
+    book: '2'
+    counts: [377, 194]
+  - kind: book_chapter_verse
+    book: '3'
+    counts: [115, 166, 133]
+  - kind: book_chapter_verse
+    book: '4'
+    counts: [295]
+  - kind: book_chapter_verse
+    book: '5'
+    counts: [379]
+
+# Prologue, chorus, induction and epilogue lines. No range kind fits them.
+references:
+  - '5.EPI.1'
+  - '5.EPI.2'
+  - '5.EPI.3'
+  - '5.EPI.4'
+  - '5.EPI.5'
+  - '5.EPI.6'
+  - '5.EPI.7'
+  - '5.EPI.8'
+  - '5.EPI.9'
+  - '5.EPI.10'
+  - '5.EPI.11'
+  - '5.EPI.12'
+  - '5.EPI.13'
+  - '5.EPI.14'
+  - '5.EPI.15'
+  - '5.EPI.16'
+  - '5.EPI.17'
+  - '5.EPI.18'
+  - '5.EPI.19'
+  - '5.EPI.20'

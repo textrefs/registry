@@ -1,0 +1,62 @@
+work:
+  key: shakespeare.taming-of-the-shrew
+  preferred_label: 'The Taming of the Shrew'
+  alternative_labels:
+    - 'Shr.'
+  status: draft
+  created: 2027-01-01
+  modified: 2027-01-01
+  creators:
+    - kind: person
+      family: Shakespeare
+      given: William
+
+citation_system: shakespeare-act-scene-line
+
+mappings:
+  - relation: alternateOf
+    conforms_to: 'https://www.wikidata.org/'
+    identifier: 'https://www.wikidata.org/entity/Q332387'
+    source: manual-curation
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+  - relation: isReferencedBy
+    conforms_to: 'https://en.wikipedia.org/'
+    identifier: 'https://en.wikipedia.org/wiki/The_Taming_of_the_Shrew'
+    source: 'wikidata:Q332387'
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+
+resolvers:
+  - provider: Folger Shakespeare Library
+    edition: 'The Folger Shakespeare, ed. Barbara A. Mowat and Paul Werstine'
+    language: en
+    access: open
+    license: CC-BY-NC-3.0
+    license_url: 'https://www.folger.edu/copyright-policy/'
+    url: 'https://www.folger.edu/explore/shakespeares-works/the-taming-of-the-shrew/read/#line-{anchor}'
+    last_checked: '2027-01-01'
+
+# Line counts per scene, read from the line anchors of the page above on
+# 2027-01-01. 2,731 lines.
+references_range:
+  - kind: book_chapter_verse
+    book: 'IND'
+    counts: [144, 147]
+  - kind: book_chapter_verse
+    book: '1'
+    counts: [264, 288]
+  - kind: book_chapter_verse
+    book: '2'
+    counts: [435]
+  - kind: book_chapter_verse
+    book: '3'
+    counts: [95, 261]
+  - kind: book_chapter_verse
+    book: '4'
+    counts: [211, 126, 203, 111, 84]
+  - kind: book_chapter_verse
+    book: '5'
+    counts: [156, 206]

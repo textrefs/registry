@@ -1,0 +1,60 @@
+work:
+  key: shakespeare.henry-vi-part-1
+  preferred_label: 'Henry VI, Part 1'
+  alternative_labels:
+    - '1H6'
+    - '1 Henry VI'
+  status: draft
+  created: 2027-01-01
+  modified: 2027-01-01
+  creators:
+    - kind: person
+      family: Shakespeare
+      given: William
+
+citation_system: shakespeare-act-scene-line
+
+mappings:
+  - relation: alternateOf
+    conforms_to: 'https://www.wikidata.org/'
+    identifier: 'https://www.wikidata.org/entity/Q643236'
+    source: manual-curation
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+  - relation: isReferencedBy
+    conforms_to: 'https://en.wikipedia.org/'
+    identifier: 'https://en.wikipedia.org/wiki/Henry_VI,_Part_1'
+    source: 'wikidata:Q643236'
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+
+resolvers:
+  - provider: Folger Shakespeare Library
+    edition: 'The Folger Shakespeare, ed. Barbara A. Mowat and Paul Werstine'
+    language: en
+    access: open
+    license: CC-BY-NC-3.0
+    license_url: 'https://www.folger.edu/copyright-policy/'
+    url: 'https://www.folger.edu/explore/shakespeares-works/henry-vi-part-1/read/#line-{anchor}'
+    last_checked: '2027-01-01'
+
+# Line counts per scene, read from the line anchors of the page above on
+# 2027-01-01. 2,713 lines.
+references_range:
+  - kind: book_chapter_verse
+    book: '1'
+    counts: [180, 153, 92, 111, 39, 31]
+  - kind: book_chapter_verse
+    book: '2'
+    counts: [85, 61, 84, 135, 129]
+  - kind: book_chapter_verse
+    book: '3'
+    counts: [210, 139, 91, 45]
+  - kind: book_chapter_verse
+    book: '4'
+    counts: [195, 56, 54, 46, 55, 57, 99]
+  - kind: book_chapter_verse
+    book: '5'
+    counts: [62, 21, 200, 175, 108]

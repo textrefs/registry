@@ -1,0 +1,59 @@
+work:
+  key: shakespeare.two-gentlemen-of-verona
+  preferred_label: 'The Two Gentlemen of Verona'
+  alternative_labels:
+    - 'TGV'
+  status: draft
+  created: 2027-01-01
+  modified: 2027-01-01
+  creators:
+    - kind: person
+      family: Shakespeare
+      given: William
+
+citation_system: shakespeare-act-scene-line
+
+mappings:
+  - relation: alternateOf
+    conforms_to: 'https://www.wikidata.org/'
+    identifier: 'https://www.wikidata.org/entity/Q232042'
+    source: manual-curation
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+  - relation: isReferencedBy
+    conforms_to: 'https://en.wikipedia.org/'
+    identifier: 'https://en.wikipedia.org/wiki/The_Two_Gentlemen_of_Verona'
+    source: 'wikidata:Q232042'
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+
+resolvers:
+  - provider: Folger Shakespeare Library
+    edition: 'The Folger Shakespeare, ed. Barbara A. Mowat and Paul Werstine'
+    language: en
+    access: open
+    license: CC-BY-NC-3.0
+    license_url: 'https://www.folger.edu/copyright-policy/'
+    url: 'https://www.folger.edu/explore/shakespeares-works/the-two-gentlemen-of-verona/read/#line-{anchor}'
+    last_checked: '2027-01-01'
+
+# Line counts per scene, read from the line anchors of the page above on
+# 2027-01-01. 2,310 lines.
+references_range:
+  - kind: book_chapter_verse
+    book: '1'
+    counts: [155, 146, 92]
+  - kind: book_chapter_verse
+    book: '2'
+    counts: [180, 22, 62, 224, 53, 43, 90]
+  - kind: book_chapter_verse
+    book: '3'
+    counts: [383, 98]
+  - kind: book_chapter_verse
+    book: '4'
+    counts: [76, 148, 51, 216]
+  - kind: book_chapter_verse
+    book: '5'
+    counts: [12, 58, 15, 186]

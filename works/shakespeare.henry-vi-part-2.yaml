@@ -1,0 +1,60 @@
+work:
+  key: shakespeare.henry-vi-part-2
+  preferred_label: 'Henry VI, Part 2'
+  alternative_labels:
+    - '2H6'
+    - '2 Henry VI'
+  status: draft
+  created: 2027-01-01
+  modified: 2027-01-01
+  creators:
+    - kind: person
+      family: Shakespeare
+      given: William
+
+citation_system: shakespeare-act-scene-line
+
+mappings:
+  - relation: alternateOf
+    conforms_to: 'https://www.wikidata.org/'
+    identifier: 'https://www.wikidata.org/entity/Q1236216'
+    source: manual-curation
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+  - relation: isReferencedBy
+    conforms_to: 'https://en.wikipedia.org/'
+    identifier: 'https://en.wikipedia.org/wiki/Henry_VI,_Part_2'
+    source: 'wikidata:Q1236216'
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+
+resolvers:
+  - provider: Folger Shakespeare Library
+    edition: 'The Folger Shakespeare, ed. Barbara A. Mowat and Paul Werstine'
+    language: en
+    access: open
+    license: CC-BY-NC-3.0
+    license_url: 'https://www.folger.edu/copyright-policy/'
+    url: 'https://www.folger.edu/explore/shakespeares-works/henry-vi-part-2/read/#line-{anchor}'
+    last_checked: '2027-01-01'
+
+# Line counts per scene, read from the line anchors of the page above on
+# 2027-01-01. 3,208 lines.
+references_range:
+  - kind: book_chapter_verse
+    book: '1'
+    counts: [271, 110, 226, 86]
+  - kind: book_chapter_verse
+    book: '2'
+    counts: [219, 87, 108, 111]
+  - kind: book_chapter_verse
+    book: '3'
+    counts: [388, 429, 33]
+  - kind: book_chapter_verse
+    book: '4'
+    counts: [156, 187, 18, 61, 13, 15, 137, 71, 51, 86]
+  - kind: book_chapter_verse
+    book: '5'
+    counts: [220, 91, 34]

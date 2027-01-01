@@ -1,0 +1,141 @@
+work:
+  key: shakespeare.henry-iv-part-2
+  preferred_label: 'Henry IV, Part 2'
+  alternative_labels:
+    - '2H4'
+    - '2 Henry IV'
+  status: draft
+  created: 2027-01-01
+  modified: 2027-01-01
+  creators:
+    - kind: person
+      family: Shakespeare
+      given: William
+
+citation_system: shakespeare-act-scene-line
+
+mappings:
+  - relation: alternateOf
+    conforms_to: 'https://www.wikidata.org/'
+    identifier: 'https://www.wikidata.org/entity/Q1232349'
+    source: manual-curation
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+  - relation: isReferencedBy
+    conforms_to: 'https://en.wikipedia.org/'
+    identifier: 'https://en.wikipedia.org/wiki/Henry_IV,_Part_2'
+    source: 'wikidata:Q1232349'
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+
+resolvers:
+  - provider: Folger Shakespeare Library
+    edition: 'The Folger Shakespeare, ed. Barbara A. Mowat and Paul Werstine'
+    language: en
+    access: open
+    license: CC-BY-NC-3.0
+    license_url: 'https://www.folger.edu/copyright-policy/'
+    url: 'https://www.folger.edu/explore/shakespeares-works/henry-iv-part-2/read/#line-{anchor}'
+    last_checked: '2027-01-01'
+
+# Line counts per scene, read from the line anchors of the page above on
+# 2027-01-01. 3,433 lines.
+references_range:
+  - kind: book_chapter_verse
+    book: '1'
+    counts: [235, 256, 116]
+  - kind: book_chapter_verse
+    book: '2'
+    counts: [202, 178, 71, 400]
+  - kind: book_chapter_verse
+    book: '3'
+    counts: [112, 345]
+  - kind: book_chapter_verse
+    book: '4'
+    counts: [380, 136, 401]
+  - kind: book_chapter_verse
+    book: '5'
+    counts: [90, 147, 144, 32, 110]
+
+# Prologue, chorus, induction and epilogue lines. No range kind fits them.
+references:
+  - 'IND.1'
+  - 'IND.2'
+  - 'IND.3'
+  - 'IND.4'
+  - 'IND.5'
+  - 'IND.6'
+  - 'IND.7'
+  - 'IND.8'
+  - 'IND.9'
+  - 'IND.10'
+  - 'IND.11'
+  - 'IND.12'
+  - 'IND.13'
+  - 'IND.14'
+  - 'IND.15'
+  - 'IND.16'
+  - 'IND.17'
+  - 'IND.18'
+  - 'IND.19'
+  - 'IND.20'
+  - 'IND.21'
+  - 'IND.22'
+  - 'IND.23'
+  - 'IND.24'
+  - 'IND.25'
+  - 'IND.26'
+  - 'IND.27'
+  - 'IND.28'
+  - 'IND.29'
+  - 'IND.30'
+  - 'IND.31'
+  - 'IND.32'
+  - 'IND.33'
+  - 'IND.34'
+  - 'IND.35'
+  - 'IND.36'
+  - 'IND.37'
+  - 'IND.38'
+  - 'IND.39'
+  - 'IND.40'
+  - 'IND.41'
+  - 'IND.42'
+  - 'EPI.1'
+  - 'EPI.2'
+  - 'EPI.3'
+  - 'EPI.4'
+  - 'EPI.5'
+  - 'EPI.6'
+  - 'EPI.7'
+  - 'EPI.8'
+  - 'EPI.9'
+  - 'EPI.10'
+  - 'EPI.11'
+  - 'EPI.12'
+  - 'EPI.13'
+  - 'EPI.14'
+  - 'EPI.15'
+  - 'EPI.16'
+  - 'EPI.17'
+  - 'EPI.18'
+  - 'EPI.19'
+  - 'EPI.20'
+  - 'EPI.21'
+  - 'EPI.22'
+  - 'EPI.23'
+  - 'EPI.24'
+  - 'EPI.25'
+  - 'EPI.26'
+  - 'EPI.27'
+  - 'EPI.28'
+  - 'EPI.29'
+  - 'EPI.30'
+  - 'EPI.31'
+  - 'EPI.32'
+  - 'EPI.33'
+  - 'EPI.34'
+  - 'EPI.35'
+  - 'EPI.36'
