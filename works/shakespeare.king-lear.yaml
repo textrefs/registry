@@ -1,0 +1,59 @@
+work:
+  key: shakespeare.king-lear
+  preferred_label: 'King Lear'
+  alternative_labels:
+    - 'Lr.'
+  status: draft
+  created: 2027-01-01
+  modified: 2027-01-01
+  creators:
+    - kind: person
+      family: Shakespeare
+      given: William
+
+citation_system: shakespeare-act-scene-line
+
+mappings:
+  - relation: alternateOf
+    conforms_to: 'https://www.wikidata.org/'
+    identifier: 'https://www.wikidata.org/entity/Q181598'
+    source: manual-curation
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+  - relation: isReferencedBy
+    conforms_to: 'https://en.wikipedia.org/'
+    identifier: 'https://en.wikipedia.org/wiki/King_Lear'
+    source: 'wikidata:Q181598'
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+
+resolvers:
+  - provider: Folger Shakespeare Library
+    edition: 'The Folger Shakespeare, ed. Barbara A. Mowat and Paul Werstine'
+    language: en
+    access: open
+    license: CC-BY-NC-3.0
+    license_url: 'https://www.folger.edu/copyright-policy/'
+    url: 'https://www.folger.edu/explore/shakespeares-works/king-lear/read/#line-{anchor}'
+    last_checked: '2027-01-01'
+
+# Line counts per scene, read from the line anchors of the page above on
+# 2027-01-01. 3,645 lines.
+references_range:
+  - kind: book_chapter_verse
+    book: '1'
+    counts: [355, 192, 29, 371, 52]
+  - kind: book_chapter_verse
+    book: '2'
+    counts: [151, 189, 21, 353]
+  - kind: book_chapter_verse
+    book: '3'
+    counts: [62, 103, 25, 197, 26, 126, 129]
+  - kind: book_chapter_verse
+    book: '4'
+    counts: [90, 118, 66, 32, 45, 316, 112]
+  - kind: book_chapter_verse
+    book: '5'
+    counts: [77, 13, 395]

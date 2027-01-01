@@ -1,0 +1,90 @@
+work:
+  key: shakespeare.romeo-and-juliet
+  preferred_label: 'Romeo and Juliet'
+  alternative_labels:
+    - 'Rom.'
+  status: draft
+  created: 2027-01-01
+  modified: 2027-01-01
+  creators:
+    - kind: person
+      family: Shakespeare
+      given: William
+
+citation_system: shakespeare-act-scene-line
+
+mappings:
+  - relation: alternateOf
+    conforms_to: 'https://www.wikidata.org/'
+    identifier: 'https://www.wikidata.org/entity/Q83186'
+    source: manual-curation
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+  - relation: isReferencedBy
+    conforms_to: 'https://en.wikipedia.org/'
+    identifier: 'https://en.wikipedia.org/wiki/Romeo_and_Juliet'
+    source: 'wikidata:Q83186'
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+
+resolvers:
+  - provider: Folger Shakespeare Library
+    edition: 'The Folger Shakespeare, ed. Barbara A. Mowat and Paul Werstine'
+    language: en
+    access: open
+    license: CC-BY-NC-3.0
+    license_url: 'https://www.folger.edu/copyright-policy/'
+    url: 'https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/read/#line-{anchor}'
+    last_checked: '2027-01-01'
+
+# Line counts per scene, read from the line anchors of the page above on
+# 2027-01-01. 3,174 lines.
+references_range:
+  - kind: book_chapter_verse
+    book: '1'
+    counts: [247, 108, 113, 121, 160]
+  - kind: book_chapter_verse
+    book: '2'
+    counts: [46, 205, 101, 219, 83, 37]
+  - kind: book_chapter_verse
+    book: '3'
+    counts: [207, 157, 186, 38, 255]
+  - kind: book_chapter_verse
+    book: '4'
+    counts: [129, 49, 60, 32, 151]
+  - kind: book_chapter_verse
+    book: '5'
+    counts: [91, 30, 321]
+
+# Prologue, chorus, induction and epilogue lines. No range kind fits them.
+references:
+  - 'PRO.1'
+  - 'PRO.2'
+  - 'PRO.3'
+  - 'PRO.4'
+  - 'PRO.5'
+  - 'PRO.6'
+  - 'PRO.7'
+  - 'PRO.8'
+  - 'PRO.9'
+  - 'PRO.10'
+  - 'PRO.11'
+  - 'PRO.12'
+  - 'PRO.13'
+  - 'PRO.14'
+  - '2.CHO.1'
+  - '2.CHO.2'
+  - '2.CHO.3'
+  - '2.CHO.4'
+  - '2.CHO.5'
+  - '2.CHO.6'
+  - '2.CHO.7'
+  - '2.CHO.8'
+  - '2.CHO.9'
+  - '2.CHO.10'
+  - '2.CHO.11'
+  - '2.CHO.12'
+  - '2.CHO.13'
+  - '2.CHO.14'

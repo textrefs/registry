@@ -1,0 +1,59 @@
+work:
+  key: shakespeare.antony-and-cleopatra
+  preferred_label: 'Antony and Cleopatra'
+  alternative_labels:
+    - 'Ant.'
+  status: draft
+  created: 2027-01-01
+  modified: 2027-01-01
+  creators:
+    - kind: person
+      family: Shakespeare
+      given: William
+
+citation_system: shakespeare-act-scene-line
+
+mappings:
+  - relation: alternateOf
+    conforms_to: 'https://www.wikidata.org/'
+    identifier: 'https://www.wikidata.org/entity/Q606830'
+    source: manual-curation
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+  - relation: isReferencedBy
+    conforms_to: 'https://en.wikipedia.org/'
+    identifier: 'https://en.wikipedia.org/wiki/Antony_and_Cleopatra'
+    source: 'wikidata:Q606830'
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+
+resolvers:
+  - provider: Folger Shakespeare Library
+    edition: 'The Folger Shakespeare, ed. Barbara A. Mowat and Paul Werstine'
+    language: en
+    access: open
+    license: CC-BY-NC-3.0
+    license_url: 'https://www.folger.edu/copyright-policy/'
+    url: 'https://www.folger.edu/explore/shakespeares-works/antony-and-cleopatra/read/#line-{anchor}'
+    last_checked: '2027-01-01'
+
+# Line counts per scene, read from the line anchors of the page above on
+# 2027-01-01. 3,619 lines.
+references_range:
+  - kind: book_chapter_verse
+    book: '1'
+    counts: [72, 214, 127, 97, 93]
+  - kind: book_chapter_verse
+    book: '2'
+    counts: [62, 288, 49, 14, 149, 166, 162]
+  - kind: book_chapter_verse
+    book: '3'
+    counts: [42, 83, 68, 41, 27, 112, 102, 7, 4, 45, 82, 44, 242]
+  - kind: book_chapter_verse
+    book: '4'
+    counts: [19, 58, 31, 49, 25, 44, 21, 50, 41, 10, 4, 56, 14, 172, 105]
+  - kind: book_chapter_verse
+    book: '5'
+    counts: [91, 437]

@@ -1,0 +1,59 @@
+work:
+  key: shakespeare.julius-caesar
+  preferred_label: 'Julius Caesar'
+  alternative_labels:
+    - 'JC'
+  status: draft
+  created: 2027-01-01
+  modified: 2027-01-01
+  creators:
+    - kind: person
+      family: Shakespeare
+      given: William
+
+citation_system: shakespeare-act-scene-line
+
+mappings:
+  - relation: alternateOf
+    conforms_to: 'https://www.wikidata.org/'
+    identifier: 'https://www.wikidata.org/entity/Q215750'
+    source: manual-curation
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+  - relation: isReferencedBy
+    conforms_to: 'https://en.wikipedia.org/'
+    identifier: 'https://en.wikipedia.org/wiki/Julius_Caesar_(play)'
+    source: 'wikidata:Q215750'
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+
+resolvers:
+  - provider: Folger Shakespeare Library
+    edition: 'The Folger Shakespeare, ed. Barbara A. Mowat and Paul Werstine'
+    language: en
+    access: open
+    license: CC-BY-NC-3.0
+    license_url: 'https://www.folger.edu/copyright-policy/'
+    url: 'https://www.folger.edu/explore/shakespeares-works/julius-caesar/read/#line-{anchor}'
+    last_checked: '2027-01-01'
+
+# Line counts per scene, read from the line anchors of the page above on
+# 2027-01-01. 2,657 lines.
+references_range:
+  - kind: book_chapter_verse
+    book: '1'
+    counts: [80, 334, 169]
+  - kind: book_chapter_verse
+    book: '2'
+    counts: [363, 137, 16, 54]
+  - kind: book_chapter_verse
+    book: '3'
+    counts: [324, 287, 40]
+  - kind: book_chapter_verse
+    book: '4'
+    counts: [55, 58, 355]
+  - kind: book_chapter_verse
+    book: '5'
+    counts: [136, 6, 123, 33, 87]

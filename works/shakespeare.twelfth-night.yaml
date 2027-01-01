@@ -1,0 +1,60 @@
+work:
+  key: shakespeare.twelfth-night
+  preferred_label: 'Twelfth Night'
+  alternative_labels:
+    - 'TN'
+    - 'Twelfth Night, or What You Will'
+  status: draft
+  created: 2027-01-01
+  modified: 2027-01-01
+  creators:
+    - kind: person
+      family: Shakespeare
+      given: William
+
+citation_system: shakespeare-act-scene-line
+
+mappings:
+  - relation: alternateOf
+    conforms_to: 'https://www.wikidata.org/'
+    identifier: 'https://www.wikidata.org/entity/Q221211'
+    source: manual-curation
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+  - relation: isReferencedBy
+    conforms_to: 'https://en.wikipedia.org/'
+    identifier: 'https://en.wikipedia.org/wiki/Twelfth_Night'
+    source: 'wikidata:Q221211'
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+
+resolvers:
+  - provider: Folger Shakespeare Library
+    edition: 'The Folger Shakespeare, ed. Barbara A. Mowat and Paul Werstine'
+    language: en
+    access: open
+    license: CC-BY-NC-3.0
+    license_url: 'https://www.folger.edu/copyright-policy/'
+    url: 'https://www.folger.edu/explore/shakespeares-works/twelfth-night/read/#line-{anchor}'
+    last_checked: '2027-01-01'
+
+# Line counts per scene, read from the line anchors of the page above on
+# 2027-01-01. 2,634 lines.
+references_range:
+  - kind: book_chapter_verse
+    book: '1'
+    counts: [43, 67, 139, 46, 318]
+  - kind: book_chapter_verse
+    book: '2'
+    counts: [47, 41, 189, 137, 212]
+  - kind: book_chapter_verse
+    book: '3'
+    counts: [172, 82, 54, 416]
+  - kind: book_chapter_verse
+    book: '4'
+    counts: [70, 133, 37]
+  - kind: book_chapter_verse
+    book: '5'
+    counts: [431]

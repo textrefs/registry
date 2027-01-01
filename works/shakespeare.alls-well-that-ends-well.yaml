@@ -1,0 +1,70 @@
+work:
+  key: shakespeare.alls-well-that-ends-well
+  preferred_label: "All's Well That Ends Well"
+  alternative_labels:
+    - 'AWW'
+  status: draft
+  created: 2027-01-01
+  modified: 2027-01-01
+  creators:
+    - kind: person
+      family: Shakespeare
+      given: William
+
+citation_system: shakespeare-act-scene-line
+
+mappings:
+  - relation: alternateOf
+    conforms_to: 'https://www.wikidata.org/'
+    identifier: 'https://www.wikidata.org/entity/Q506865'
+    source: manual-curation
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+  - relation: isReferencedBy
+    conforms_to: 'https://en.wikipedia.org/'
+    identifier: 'https://en.wikipedia.org/wiki/All%27s_Well_That_Ends_Well'
+    source: 'wikidata:Q506865'
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+
+resolvers:
+  - provider: Folger Shakespeare Library
+    edition: 'The Folger Shakespeare, ed. Barbara A. Mowat and Paul Werstine'
+    language: en
+    access: open
+    license: CC-BY-NC-3.0
+    license_url: 'https://www.folger.edu/copyright-policy/'
+    url: 'https://www.folger.edu/explore/shakespeares-works/alls-well-that-ends-well/read/#line-{anchor}'
+    last_checked: '2027-01-01'
+
+# Line counts per scene, read from the line anchors of the page above on
+# 2027-01-01. 3,078 lines.
+#
+# 5.EPI.2 is missing on purpose. Folger gives that line the anchor of 5.EPI.1,
+# so no link can reach it. Add it when Folger corrects the anchor.
+references_range:
+  - kind: book_chapter_verse
+    book: '1'
+    counts: [235, 86, 273]
+  - kind: book_chapter_verse
+    book: '2'
+    counts: [231, 67, 316, 58, 103]
+  - kind: book_chapter_verse
+    book: '3'
+    counts: [27, 140, 14, 44, 120, 122, 54]
+  - kind: book_chapter_verse
+    book: '4'
+    counts: [105, 88, 362, 40, 108]
+  - kind: book_chapter_verse
+    book: '5'
+    counts: [45, 56, 379]
+
+# Prologue, chorus, induction and epilogue lines. No range kind fits them.
+references:
+  - '5.EPI.1'
+  - '5.EPI.3'
+  - '5.EPI.4'
+  - '5.EPI.5'
+  - '5.EPI.6'
