@@ -1,0 +1,51 @@
+work:
+  key: gaius.institutes
+  preferred_label: Institutes
+  alternative_labels:
+    - 'Institutiones'
+    - 'Institutes of Gaius'
+    - 'Gai Institutiones'
+    - 'Institutionum commentarii quattuor'
+    - 'Institutionen'
+    - 'Gai. Inst.'
+    - 'Gai.'
+  status: draft
+  created: 2027-01-01
+  modified: 2027-01-01
+  creators:
+    - kind: person
+      family: Gaius
+
+citation_system: gaius-book-paragraph
+
+mappings:
+  - relation: alternateOf
+    conforms_to: 'https://www.wikidata.org/'
+    identifier: 'https://www.wikidata.org/entity/Q1229830'
+    source: manual-curation
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+  - relation: isReferencedBy
+    conforms_to: 'https://en.wikipedia.org/'
+    identifier: 'https://en.wikipedia.org/wiki/Institutes_(Gaius)'
+    source: 'wikidata:Q1229830'
+    status: draft
+    created: 2027-01-01
+    modified: 2027-01-01
+
+resolvers:
+  - provider: The Roman Law Library
+    edition: 'Gai Institutionum commentarii quattuor, ed. Seckel and Kuebler'
+    language: la
+    access: open
+    # One page per book, one anchor per paragraph. Checked 2027-01-01: an unknown
+    # anchor opens the top of the book. The site states no licence for the text.
+    url: 'https://droitromain.univ-grenoble-alpes.fr/Responsa/gai{book}.htm#{paragraph}'
+    last_checked: '2027-01-01'
+
+# Read from the anchors of the 4 book pages on 2027-01-01: 901 paragraphs. The
+# numbers run without a gap in every book.
+references_range:
+  - kind: book_chapter
+    counts: [200, 289, 225, 187]

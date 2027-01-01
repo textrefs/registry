@@ -1,0 +1,13 @@
+key: institutes-book-title-paragraph
+preferred_label: Institutes book-title-paragraph
+description: >-
+  Justinian's Institutes cited by book, title and paragraph
+  (`book.title.paragraph`), e.g. 2.1.12, in the numbering of Krueger. `pr` is
+  the principium, the text before paragraph 1, e.g. 2.1.pr. A title with one
+  undivided text is cited by title, e.g. 1.7.
+# `{anchor}` is the whole locator for a paragraph. For a principium or an
+# undivided title it is the title number only, without the book and `.pr`.
+locator_regex: '^(?=(?<book>[1-4])\.)(?:[1-4]\.(?=[0-9]+(?:\.pr)?$))?(?<anchor>[1-9][0-9]?(?:\.[1-9][0-9]?\.[1-9][0-9]?)?)(?:\.pr)?$'
+status: draft
+created: 2027-01-01
+modified: 2027-01-01
