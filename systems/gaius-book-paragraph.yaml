@@ -1,0 +1,9 @@
+key: gaius-book-paragraph
+preferred_label: Gaius book-paragraph
+description: >-
+  The Institutes of Gaius cited by book and paragraph (`book.paragraph`), e.g.
+  1.8, in the numbering of Seckel and Kuebler.
+locator_regex: '^(?<book>[1-4])\.(?<paragraph>[1-9][0-9]{0,2})$'
+status: draft
+created: 2027-01-01
+modified: 2027-01-01

@@ -1,0 +1,13 @@
+key: codex-book-title-lex-paragraph
+preferred_label: Codex book-title-lex-paragraph
+description: >-
+  The Codex Justinianus cited by book, title, lex and paragraph
+  (`book.title.lex.paragraph`), e.g. 4.1.12.1, in the numbering of Krueger. The
+  paragraph is optional: 4.1.12 is the whole lex. `pr` is the principium, the
+  text before paragraph 1, e.g. 4.1.12.pr.
+# The lookahead fixes the number of parts: three or four. `{anchor}` is the
+# locator without `.pr`, and `{book}` is the book number.
+locator_regex: '^(?=[^.]+(?:\.[^.]+){2,3}$)(?<anchor>(?<book>[1-9]|1[0-2])\.[1-9][0-9]?\.[1-9][0-9]{0,2}[a-z]?(?:\.[1-9][0-9]{0,2}[a-z]?)?)(?:\.pr)?$'
+status: draft
+created: 2027-01-01
+modified: 2027-01-01
