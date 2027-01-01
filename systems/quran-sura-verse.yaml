@@ -19,6 +19,7 @@ description: >-
 # uses. `2:255` is how the Qurʾān is cited; a locator may not contain `/`, but
 # a colon is safe end to end.
 locator_regex: '^(?<sura>[1-9]|[1-9][0-9]|10[0-9]|11[0-4]):(?<verse>[1-9][0-9]{0,2})$'
+separator: ':'
 status: draft
 created: 2026-08-25
 modified: 2026-08-25
