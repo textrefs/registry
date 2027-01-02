@@ -91,7 +91,7 @@ resolvers:
           1Chr: 1CH
           2Chr: 2CH
     url: 'https://www.die-bibel.de/bibel/BHS/{bookUsfm}.{chapter}/#BHS.{bookUsfm}.{chapter}.{verse}'
-    last_checked: '2026-08-12'
+    last_checked: '2027-01-02'
 
 # Verse counts per chapter for all 39 books, derived from the Westminster
 # Leningrad Codex (openscriptures/morphhb) — the Masoretic text BHS presents.

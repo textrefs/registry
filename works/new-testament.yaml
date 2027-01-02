@@ -79,7 +79,7 @@ resolvers:
           Jude: JUD
           Rev: REV
     url: 'https://www.die-bibel.de/bibel/NA28/{bookUsfm}.{chapter}/#NA28.{bookUsfm}.{chapter}.{verse}'
-    last_checked: '2026-08-12'
+    last_checked: '2027-01-02'
 
 # The Wikisource King James Version resolver was removed: en.wikisource.org
 # migrated most books to one continuous page each, so `.../{Book}/Chapter_{n}`
