@@ -78,7 +78,7 @@ resolvers:
           3John: 3JN
           Jude: JUD
           Rev: REV
-    url: 'https://www.die-bibel.de/bibel/NA28/{bookUsfm}.{chapter}/#{bookUsfm}.{chapter}.{verse}'
+    url: 'https://www.die-bibel.de/bibel/NA28/{bookUsfm}.{chapter}/#NA28.{bookUsfm}.{chapter}.{verse}'
     last_checked: '2026-08-12'
 
 # The Wikisource King James Version resolver was removed: en.wikisource.org
