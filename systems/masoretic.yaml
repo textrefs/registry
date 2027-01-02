@@ -1,0 +1,12 @@
+key: masoretic
+preferred_label: Masoretic book-chapter-verse (OSIS)
+description: >-
+  Hebrew Bible cited as `Book.Chapter.Verse`, in the chapter and verse division
+  of the Masoretic text: Joel has four chapters and Malachi has three. The book
+  vocabulary is the OSIS book abbreviation list (CrossWire), case-sensitive as
+  published there — e.g. `Gen`, `Exod`, `1Sam`. Chapter and verse are positive
+  integers without leading zeros.
+locator_regex: '^(?<book>[1-4]?[A-Za-z][A-Za-z0-9]*)\.(?<chapter>[1-9][0-9]*)\.(?<verse>[1-9][0-9]*)$'
+status: draft
+created: 2026-05-31
+modified: 2027-01-02
