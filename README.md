@@ -12,7 +12,7 @@ systems/{key}.yaml    # One CitationSystem per file
 decisions/            # ADRs scoped to the registry
 ```
 
-Only hand-authored YAML lives here. The compiled registry — expanded `CanonicalReference` and `MappingAssertion` records, the URL `aliases.json`, JSONL resources, and the Frictionless `datapackage.json` — is derived at build time by the compiler in `textrefs/textrefs.org` (see `.gitignore`). Published dumps are long-term archived in the [TextRefs Zenodo community](https://zenodo.org/communities/textrefs/) and receive citable DOIs.
+Only hand-authored YAML lives here. The compiled registry — expanded `CanonicalReference` and `MappingAssertion` records, JSONL resources, and the Frictionless `datapackage.json` — is derived at build time by the compiler in `textrefs/textrefs.org` (see `.gitignore`). Published dumps are long-term archived in the [TextRefs Zenodo community](https://zenodo.org/communities/textrefs/) and receive citable DOIs.
 
 See the [authoring guide](https://textrefs.org/get-started/authoring/) for the YAML format and the [versioning policy](https://textrefs.org/standard/versioning/) for the release process.
 
@@ -24,4 +24,4 @@ See the [authoring guide](https://textrefs.org/get-started/authoring/) for the Y
 
 ## Data boundaries
 
-Registry records describe citation identity, mappings, aliases, and resolver targets. They do not contain full text, critical apparatus, protected translations, or application code.
+Registry records describe citation identity, mappings, and resolver targets. They do not contain full text, critical apparatus, protected translations, or application code.

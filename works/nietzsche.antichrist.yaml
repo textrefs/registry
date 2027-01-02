@@ -7,13 +7,13 @@ work:
     - 'A'
   status: draft
   created: 2026-08-26
-  modified: 2026-08-26
+  modified: 2027-01-02
   creators:
     - kind: person
       family: Nietzsche
       given: Friedrich
 
-citation_system: integer-section
+citation_system: section
 
 mappings:
   - relation: alternateOf

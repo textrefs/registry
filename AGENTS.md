@@ -4,7 +4,7 @@ Registry data for TextRefs. This directory is the [`textrefs/registry`](https://
 
 ## Commands (run from the parent repo)
 
-- `npm run validate:data` — schema + UUIDv5 determinism + JSON-LD context completeness.
+- `npm run validate:data` — schema, identifiers and JSON-LD context completeness.
 - `npm run compile:data` — expands `references_range`, emits JSONL resources plus datapackage.
 - `npm run build:data` — both of the above.
 
@@ -12,17 +12,18 @@ Registry data for TextRefs. This directory is the [`textrefs/registry`](https://
 
 - Verify a Wikidata QID before mapping: fetch `https://www.wikidata.org/wiki/Special:EntityData/Q{n}.json` and confirm `labels.en.value` is the work — not an edition, translation, place, animal, or disambiguation page.
 - Choose the mapping relation by what the target is, not by confidence: `alternateOf` when the target is another entity denoting the same Work (e.g. a Wikidata item); `isReferencedBy` when the target is a document or page about the Work (e.g. a Wikipedia article).
-- Do not casually edit UUIDv5 seed fields: mapping (`subject`, `relation`, `target.identifier`); reference (`work_key`, `citation_system_key`, `locator`). Changing any of these mints a new ID.
+- Do not casually edit identity fields: mapping (`subject`, `relation`, `target.identifier`); reference (`work_key`, `citation_system_key`, `locator`). A change to one of them mints a new ID.
+- Name a citation system for what separates it from rival numberings of the same work. The work key already gives the context. Name the edition or the tradition where rivals exist (`folger`, `masoretic`). Use a short plain name elsewhere (`section`).
 - `separator:` on the system when the tradition does not join locator parts with `.` (the Qurʾān: `2:255`). `references_range` uses it.
 - `references_range:` when the canonical set is regular and complete; `references:` when it is sparse, hierarchical, or source-defined.
-- The top-level `citation_system:` is the work's **preferred** system: it is what mints the short `/cite/{work_key}/{locator}` alias and what the compiler publishes as `preferred_citation_system_key`. Changing it retargets that alias to a different reference — aliases are presentational and may be retargeted, but say so in the PR (ADR-0005).
-- A work cited under more than one system lists the others under `additional_systems:`, each with its own `citation_system:`, `resolvers:`, and locators. Their references get only the qualified `/cite/{work_key}/{citation_system_key}/{locator}` alias.
+- The top-level `citation_system:` is the work's **preferred** system: the compiler publishes it as `preferred_citation_system_key`. It sets the default presentation only (ADR-0005).
+- A work cited under more than one system lists the others under `additional_systems:`, each with its own `citation_system:`, `resolvers:`, and locators.
 - `reference_status:` sets the status of one block's references. The top-level block defaults to the work's status; an `additional_systems` block defaults to `draft` and never inherits `active` — promote a fallback system deliberately, not by adding it.
-- Locators MUST NOT contain `/`: the alias grammar tells `{work}/{locator}` from `{work}/{system}/{locator}` by segment count alone, and the compiler rejects the file otherwise.
+- A locator is part of its identifier. It uses only ASCII letters, digits, `.`, `_`, `:` and `-`, and it starts with a letter or a digit. It does not end in `.` or `.json`.
 - Resolver template variables: `{chapter}` etc. come from named capture groups in the system's `locator_regex`; compiler also derives `{var02..04}`, `{varRoman}`, and `{verseGlobal}` (the last requires `chapter_sizes:` on the system). Confirm the variables you use exist.
 - For URLs that don't fit a template, use `url_by.{var}` maps; for one-off URLs, `extra_resolvers` on the reference.
 - Record `last_checked` on resolver URLs when adding or updating source-derived resolvers, and note licence/access where known.
-- Data boundaries: citation identity, mappings, aliases, resolver targets only. No full text, critical apparatus, protected translations, or application code.
+- Data boundaries: citation identity, mappings, resolver targets only. No full text, critical apparatus, protected translations, or application code.
 
 ## Naming and identity
 
@@ -43,7 +44,7 @@ Get `work.key`, `work.preferred_label`, and `work.creators` right on the first a
   - Unique within the work, and never a repeat of `preferred_label`. The compiler rejects both.
   - Two different works may share an entry — `Ethics` fits Aristotle and Spinoza. This is allowed.
   - Omit the key when there is nothing to add. An empty list is rejected.
-  - Not a UUIDv5 seed field, so adding or correcting a label never mints a new ID.
+  - Not an identity field, so adding or correcting a label never mints a new ID.
 
 - **`creators`** — CSL-style entries matching the `Creator` schema. Follow CSL-JSON conventions so citeproc-js / Zotero render correctly.
   - Standard names with family + given: `kind: person`, e.g. `{ family: Wittgenstein, given: Ludwig }`.

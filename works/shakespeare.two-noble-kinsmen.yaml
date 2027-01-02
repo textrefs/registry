@@ -5,7 +5,7 @@ work:
     - 'TNK'
   status: draft
   created: 2027-01-01
-  modified: 2027-01-01
+  modified: 2027-01-02
   creators:
     - kind: person
       family: Shakespeare
@@ -14,7 +14,7 @@ work:
       family: Fletcher
       given: John
 
-citation_system: shakespeare-act-scene-line
+citation_system: folger
 
 mappings:
   - relation: alternateOf

@@ -1,0 +1,11 @@
+key: nt-verse
+preferred_label: New Testament book-chapter-verse
+description: >-
+  New Testament locator: `Book.Chapter.Verse`, e.g. `John.3.16`. The book
+  names are the OSIS abbreviations (CrossWire), case-sensitive as published
+  there, e.g. `Matt`, `John`, `1Cor`. Chapter and verse are positive integers
+  without leading zeros.
+locator_regex: '^(?<book>[1-4]?[A-Za-z][A-Za-z0-9]*)\.(?<chapter>[1-9][0-9]*)\.(?<verse>[1-9][0-9]*)$'
+status: draft
+created: 2026-05-31
+modified: 2027-01-02

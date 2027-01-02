@@ -7,13 +7,13 @@ work:
     - 'Philosophische Untersuchungen'
   status: draft
   created: 2026-06-02
-  modified: 2026-08-25
+  modified: 2027-01-02
   creators:
     - kind: person
       family: Wittgenstein
       given: Ludwig
 
-citation_system: integer-section
+citation_system: section
 
 mappings:
   - relation: alternateOf

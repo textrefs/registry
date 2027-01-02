@@ -6,9 +6,9 @@ work:
     - 'Neues Testament'
   status: draft
   created: 2026-05-31
-  modified: 2026-08-25
+  modified: 2027-01-02
 
-citation_system: bible-book-chapter-verse
+citation_system: nt-verse
 
 mappings:
   - relation: alternateOf
