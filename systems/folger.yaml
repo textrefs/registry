@@ -1,5 +1,5 @@
-key: shakespeare-act-scene-line
-preferred_label: Shakespeare act-scene-line
+key: folger
+preferred_label: Folger Shakespeare act-scene-line
 description: >-
   Shakespeare's plays cited by act, scene and line (`act.scene.line`), e.g.
   3.1.64. Line numbers differ between editions. This system follows the
@@ -10,4 +10,4 @@ description: >-
 locator_regex: '^(?<anchor>(?:(?<act>[1-5])\.(?<scene>[1-9][0-9]?|CHO|EPI)|IND\.[12]|PRO|IND|EPI)\.(?<line>[1-9][0-9]{0,3}))$'
 status: draft
 created: 2027-01-01
-modified: 2027-01-01
+modified: 2027-01-02

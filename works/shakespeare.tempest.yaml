@@ -5,13 +5,13 @@ work:
     - 'Tmp.'
   status: draft
   created: 2027-01-01
-  modified: 2027-01-01
+  modified: 2027-01-02
   creators:
     - kind: person
       family: Shakespeare
       given: William
 
-citation_system: shakespeare-act-scene-line
+citation_system: folger
 
 mappings:
   - relation: alternateOf
